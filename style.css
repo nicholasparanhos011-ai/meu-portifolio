@@ -164,8 +164,9 @@ color: #3b82f6;
 
     nav {
         width: calc(100% - 40px);
-        align-items: flex-start;
-        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
         padding: 24px 0;
     }
 
@@ -175,9 +176,9 @@ color: #3b82f6;
     }
 
     nav ul {
-        justify-content: flex-end;
+        justify-content: center;
         flex-wrap: wrap;
-        gap: 10px 16px;
+        gap: 10px 20px;
     }
 
     nav li {
@@ -420,6 +421,11 @@ color: #3b82f6;
     .projetos {
         min-height: auto;
         padding: 80px 24px;
+    }
+
+    .projetos h2 {
+        font-size: clamp(32px, 8vw, 42px);
+        letter-spacing: -1.5px;
     }
 
     .cardss {
