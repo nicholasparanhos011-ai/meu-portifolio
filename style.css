@@ -331,7 +331,7 @@ color: #3b82f6;
 
 .cardss {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     justify-items: center;
     gap: 28px;
     max-width: 1080px;
@@ -429,6 +429,7 @@ color: #3b82f6;
     }
 
     .cardss {
+        grid-template-columns: minmax(0, 1fr);
         margin-top: 36px;
     }
 
